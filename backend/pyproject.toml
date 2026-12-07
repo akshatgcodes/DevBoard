@@ -4,12 +4,12 @@ version = "0.1.0"
 description = "Developer productivity dashboard: GitHub + LeetCode activity, daily goals, streak risk"
 requires-python = ">=3.11,<3.14"
 dependencies = [
-    "fastapi>=0.165.0",
+    "fastapi>=0.165.1",
     "uvicorn[standard]>=0.55.0",
     "httpx>=0.29.0",
     "sqlalchemy>=2.1.9",
     "psycopg[binary]>=3.3.9",
-    "pydantic-settings>=2.16.3",
+    "pydantic-settings>=2.16.4",
     "itsdangerous>=2.2",
 ]
 
